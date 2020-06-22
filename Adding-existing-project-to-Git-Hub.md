@@ -6,7 +6,7 @@ git config --global user.email <yourGitHubEmailAccount>
 git add .
 
 git status
-# edit .gitignore to ignore folder you don't want
+ edit .gitignore to ignore folder you don't want
 
 git commit -m "first commit"
 git remote add origin https://github.com/<yourGitHubAccount>/<yourRepo.git>
@@ -30,4 +30,5 @@ then our projects files added to Github online Repo.
 
 **References:**
 https://stackoverflow.com/questions/45891052/vs-code-how-to-use-github-with-existing-local-project
+
 https://stackoverflow.com/questions/37937984/git-refusing-to-merge-unrelated-histories-on-rebase
