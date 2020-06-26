@@ -1,16 +1,21 @@
 **Git Command Line:**
 cd to project folder
-git init .
-git config --global user.name <yourGitHubAccount>
-git config --global user.email <yourGitHubEmailAccount>
-git add .
+`git init .`
 
-git status
+`git config --global user.name <yourGitHubAccount>`
+
+`git config --global user.email <yourGitHubEmailAccount>`
+
+`git add .`
+
+`git status`
  edit .gitignore to ignore folder you don't want
 
-git commit -m "first commit"
-git remote add origin https://github.com/<yourGitHubAccount>/<yourRepo.git>
-git push -u origin master
+`git commit -m "first commit"`
+
+`git remote add origin https://github.com/<yourGitHubAccount>/<yourRepo.git>`
+
+`git push -u origin master`
 
 Note: Make sure your GitHub repo was actually empty (no README.md)
 The last command should add our project files to Github online repo.
@@ -23,8 +28,9 @@ The default behavior has changed since Git 2.9:
 
 We can use --allow-unrelated-histories to force the merge to happen.
 
-git pull origin branchname --allow-unrelated-histories
-git push origin master
+`git pull origin branchname --allow-unrelated-histories`
+
+`git push origin master`
 
 then our projects files added to Github online Repo.
 
